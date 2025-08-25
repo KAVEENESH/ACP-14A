@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>activity-1</title>
+    <style>
+        *{
+            background-color: black ;
+            color: aliceblue;
+            font-family: 'Courier New';
+        }
+    </style>
+</head>
+<body>
+    <h2>CHOOSE THE CORRECT ANSWER</h2>
+    <p> what is 1+1?</p>
+    <button id="lol" style="background-color: rgb(68, 0, 90) ;">2</button>
+    <button id="skibidi" style="background-color: rgb(68, 0, 90) ;">11</button>
+    <p id="g" style="color: green;"></p>
+    <p id="f" style="color: red;"></p>
+    <script>
+        document.getElementById("lol").onclick=function(){
+            var x=1;
+            var y=1;
+            document.getElementById("g").innerHTML= x+y+ " is correct answer";
+        }
+        document.getElementById("skibidi").onclick = function () {
+                var x = 1;
+                var y = 1;
+                document.getElementById("f").innerHTML = String(x) + String(y) + " is wrong answer";
+            }
+    </script>
+    <h1>PRESS TO LOAD MORE</h1>
+    <p>don't try if you have bad computer</p>
+    <button id="nah">LOAD MORE</button>
+    <p id="gh" style="color: rgb(255, 6, 6);"></p>
+    <script>
+        document.getElementById("nah").onclick=function(){
+            try{
+                addadert("loading");
+            }
+            catch(err){
+                document.getElementById("gh").innerHTML = err.message 
+                +" -TRY AGAIN";
+            }
+        }
+    </script>
+    <h1>110-424 = ?</h1>
+    <button id="delulu">answer</button>
+    <p id="delul" style="color: rgb(0, 255, 34);"></p>
+    <script>
+        document.getElementById("delulu").onclick=function(){
+            add=(a,b)=>a-b;
+            document.getElementById("delul").innerHTML = add(110,424);
+        }
+    </script>
+</body>
+</html>
